@@ -1,0 +1,9 @@
+applications:
+  - name: cook
+    random-route: true
+    memory: 64M
+    buildpack: python_buildpack
+    services:
+      - cook-config-server
+    env:
+      PROFILES: development
