@@ -13,7 +13,7 @@ MarkupSafe==3.0.2
 orderedmultidict==1.0.1
 packaging==25.0
 python-dotenv==1.0.0
-requests==2.31.0
+requests==2.32.4
 six==1.17.0
 urllib3==2.5.0
 Werkzeug==3.1.3
